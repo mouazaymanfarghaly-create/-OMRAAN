@@ -1,3 +1,4 @@
+import Records from "@/components/Records";
 import AppShell from "@/components/AppShell";
 import Header from "@/components/Header";
 import { notFound } from "next/navigation";
@@ -20,9 +21,9 @@ export default function SectionPage({ params }: { params: { section: string } })
   if (!section) notFound();
   return <AppShell>
     <Header title={section.title} subtitle={section.description} />
-    <div className="card p-6">
+    {["projects","assets","maintenance","reports"].includes(params.section) ? <Records key={params.section} table={params.section} /> : <div className="card p-6">
       <p className="text-slate-500">هذا القسم قيد التجهيز، ولم يتم ربط بياناته بعد.</p>
       <Link href="/admin" className="mt-4 inline-block font-bold text-[#10243A]">العودة للوحة التحكم</Link>
-    </div>
+    </div>}
   </AppShell>;
 }
