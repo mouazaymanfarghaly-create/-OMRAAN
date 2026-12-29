@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Link from "next/link";
 
 const sections = [
+  { href: "/admin/officials", title: "مسؤولو المواقع" },
   { href: "/admin/projects", title: "المشروعات" },
   { href: "/admin/assets", title: "المنشآت والأصول" },
   { href: "/admin/maintenance", title: "الصيانة" },
