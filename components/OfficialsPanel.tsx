@@ -18,7 +18,7 @@ export default function OfficialsPanel() {
  function add(e:React.FormEvent) {
   e.preventDefault();
   if(!name.trim() || !site.trim()) return;
-  setOfficials(old=>[...old,{id:Math.max(0,...old.map(o=>o.id))+1,name:name.trim(),site:site.trim(),updates:[],replies:[]}]);
+  setOfficials(old=>[...old,{id:Math.max(0,...old.map(o=>o.id))+1,name:name.trim(),site:site.trim(),updates:[],replies:[],notes:[]}]);
   setName("");setSite("");
  }
  function publish(e:React.FormEvent) {
