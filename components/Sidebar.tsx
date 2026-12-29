@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { LayoutDashboard,FolderKanban,Building2,Wrench,Map,ChartNoAxesCombined,BrainCircuit,FileText,Users,Settings,LogOut } from "lucide-react";
-import { createClient } from "@/lib/supabase/client";
+import { createClient } from "@/lib/client";
 const links = [
   ["/","لوحة التحكم",LayoutDashboard],["/projects","إدارة المشروعات",FolderKanban],
   ["/assets","المنشآت والأصول",Building2],["/maintenance","إدارة الصيانة",Wrench],
