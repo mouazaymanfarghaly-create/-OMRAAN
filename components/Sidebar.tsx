@@ -8,7 +8,7 @@ const links = [
   ["/admin/assets","المنشآت والأصول",Building2],["/admin/maintenance","إدارة الصيانة",Wrench],
   ["/admin/map","الخريطة التفاعلية",Map],["/admin/analytics","تحليل الموارد",ChartNoAxesCombined],
   ["/admin/intelligence","ذكاء عُمران",BrainCircuit],["/admin/reports","مركز التقارير",FileText],
-  ["/admin/users","المستخدمون",Users],["/admin/settings","الإعدادات",Settings]
+  ["/admin/officials","مسؤولو المواقع",Users],["/admin/users","المستخدمون",Users],["/admin/settings","الإعدادات",Settings]
 ] as const;
 export default function Sidebar() {
   const path = usePathname();
