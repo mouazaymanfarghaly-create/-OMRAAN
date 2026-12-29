@@ -4,11 +4,11 @@ import { usePathname } from "next/navigation";
 import { LayoutDashboard,FolderKanban,Building2,Wrench,Map,ChartNoAxesCombined,BrainCircuit,FileText,Users,Settings,LogOut } from "lucide-react";
 import { createClient } from "@/lib/client";
 const links = [
-  ["/","لوحة التحكم",LayoutDashboard],["/projects","إدارة المشروعات",FolderKanban],
-  ["/assets","المنشآت والأصول",Building2],["/maintenance","إدارة الصيانة",Wrench],
-  ["/map","الخريطة التفاعلية",Map],["/analytics","تحليل الموارد",ChartNoAxesCombined],
-  ["/intelligence","ذكاء عُمران",BrainCircuit],["/reports","مركز التقارير",FileText],
-  ["/users","المستخدمون",Users],["/settings","الإعدادات",Settings]
+  ["/admin","لوحة التحكم",LayoutDashboard],["/admin/projects","إدارة المشروعات",FolderKanban],
+  ["/admin/assets","المنشآت والأصول",Building2],["/admin/maintenance","إدارة الصيانة",Wrench],
+  ["/admin/map","الخريطة التفاعلية",Map],["/admin/analytics","تحليل الموارد",ChartNoAxesCombined],
+  ["/admin/intelligence","ذكاء عُمران",BrainCircuit],["/admin/reports","مركز التقارير",FileText],
+  ["/admin/users","المستخدمون",Users],["/admin/settings","الإعدادات",Settings]
 ] as const;
 export default function Sidebar() {
   const path = usePathname();
